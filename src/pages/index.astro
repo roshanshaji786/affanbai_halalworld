@@ -56,21 +56,17 @@ const schema = [{
     </div>
   </section>
 
-  <section class="section section--tint" id="departure" aria-labelledby="journey-title">
+  <section class="section photo-band" style={`--bg-sm:url(${u('/images/madinah-800.webp')});--bg-lg:url(${u('/images/madinah-1600.webp')})`} id="departure" aria-labelledby="journey-title">
     <div class="container"><NextJourney /></div>
   </section>
 
-  <section class="section section--pattern" aria-labelledby="umrah-title">
+  <section class="section photo-band" style={`--bg-sm:url(${u('/images/makkah-800.webp')});--bg-lg:url(${u('/images/makkah-1600.webp')})`} aria-labelledby="umrah-title">
     <div class="container">
       <div class="head reveal">
         <Kicker ar={arabic.umrah} text="Umrah" />
         <svg class="talbiyah talbiyah--light" viewBox={talbiyah.viewBox} role="img" aria-label={`${talbiyah.text} (Labbayk Allahumma Labbayk)`} lang="ar"><path d={talbiyah.d} /></svg>
         <h2 id="umrah-title">Two ways to go. <span class="accent">Both planned by us.</span></h2>
         <p class="lead">Most of our pilgrims choose a tailor-made Umrah. If you would rather travel with others and a guide, join one of our three group departures a year.</p>
-      </div>
-      <div class="holy reveal">
-        <figure><img src={u('/images/makkah-800.webp')} srcset={`${u('/images/makkah-800.webp')} 800w, ${u('/images/makkah-1600.webp')} 1600w`} sizes="(min-width: 900px) 560px, 92vw" width="800" height="820" loading="lazy" decoding="async" alt="Masjid al-Haram and the Makkah clock tower at night" /><figcaption><b>Makkah</b>Masjid al-Haram</figcaption></figure>
-        <figure><img src={u('/images/madinah-800.webp')} srcset={`${u('/images/madinah-800.webp')} 800w, ${u('/images/madinah-1600.webp')} 1600w`} sizes="(min-width: 900px) 560px, 92vw" width="800" height="533" loading="lazy" decoding="async" alt="The Green Dome of Masjid an-Nabawi in Madinah" /><figcaption><b>Madinah</b>Masjid an-Nabawi</figcaption></figure>
       </div>
       <div class="ways">
         {umrahWays.map((w, i) => (
@@ -86,7 +82,7 @@ const schema = [{
     </div>
   </section>
 
-  <section class="section section--tint" aria-labelledby="how-title">
+  <section class="section photo-band" style={`--bg-sm:url(${u('/images/madinah-umbrellas-800.webp')});--bg-lg:url(${u('/images/madinah-umbrellas-1600.webp')})`} aria-labelledby="how-title">
     <div class="container">
       <div class="head reveal">
         <Kicker ar={arabic.journey} text="How we work" />

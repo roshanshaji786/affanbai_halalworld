@@ -525,14 +525,10 @@ a.service { text-decoration: none; color: inherit; }
   .section--dark.has-photo { background-image: linear-gradient(rgba(243, 246, 245, 0.88), rgba(233, 239, 236, 0.93)), var(--bg-lg); background-attachment: fixed; }
 }
 
-/* Makkah and Madinah photo tiles */
-.holy { display: grid; gap: 14px; margin: 8px 0 28px; }
-.holy figure { position: relative; margin: 0; border-radius: var(--radius-lg); overflow: hidden; aspect-ratio: 4 / 3; box-shadow: 0 24px 60px -30px rgba(21, 90, 68, 0.45); }
-.holy img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 1.2s var(--ease); }
-.holy figure:hover img { transform: scale(1.04); }
-.holy figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 40px 20px 18px; background: linear-gradient(transparent, rgba(0, 0, 0, 0.6)); color: #fff; font-size: 0.85rem; }
-.holy figcaption b { display: block; font-family: var(--font-display); font-size: 1.8rem; font-weight: 600; line-height: 1.1; }
-@media (min-width: 700px) { .holy { grid-template-columns: 1fr 1fr; } .holy figure { aspect-ratio: 5 / 4; } }
+/* Makkah and Madinah photos as section backgrounds */
+.photo-band { position: relative; background-color: #f6f7f7; background-image: linear-gradient(rgba(246, 247, 247, 0.8), rgba(246, 247, 247, 0.72)), var(--bg-sm); background-size: cover; background-position: center; }
+@media (min-width: 900px) { .photo-band { background-image: linear-gradient(rgba(246, 247, 247, 0.78), rgba(246, 247, 247, 0.62)), var(--bg-lg); background-attachment: fixed; } }
+.photo-band .head h2, .photo-band .head .lead { text-shadow: 0 1px 12px rgba(255, 255, 255, 0.9); }
 
 /* Next journey poster */
 .journey--poster { grid-template-columns: 1fr; }
