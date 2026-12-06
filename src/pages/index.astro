@@ -1,4 +1,5 @@
 ---
+import Photo from '../components/Photo.astro';
 import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
 import NextJourney from '../components/NextJourney.astro';
@@ -71,6 +72,7 @@ const schema = [{
       <div class="ways">
         {umrahWays.map((w, i) => (
           <article class:list={['way', 'reveal', { 'way--primary': i === 0 }]}>
+            <Photo name={i === 0 ? 'makkah' : 'madinah'} class="way-photo" />
             <span class="way-kicker">{w.kicker}</span>
             <h3>{w.name}</h3>
             <p>{w.short}</p>

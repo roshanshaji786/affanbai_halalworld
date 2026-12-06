@@ -1,4 +1,5 @@
 ---
+import Photo from '../components/Photo.astro';
 import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import Icon from '../components/Icon.astro';
@@ -30,6 +31,7 @@ const schema = [
   <section class="section">
     <div class="container">
       <div class="head"><h2>You choose three things</h2><p class="lead">Everything else follows from these. We suggest what works if you are unsure.</p></div>
+      <Photo name="makkah" class="photo-wide" sizes="(min-width: 1200px) 1120px, 92vw" />
       <div class="options">
         <div><h3><Icon name="calendar" class="opt-icon" /> Days</h3><ul class="chips">{tailorOptions.days.map((d) => <li>{d}</li>)}</ul></div>
         <div><h3><Icon name="pin" class="opt-icon" /> Distance from the Haram</h3><ul class="chips">{tailorOptions.distance.map((d) => <li>{d}</li>)}</ul></div>
