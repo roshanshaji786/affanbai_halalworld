@@ -14,8 +14,9 @@ const schema = [{
 ---
 <Base title="Flights, visas and hotels" description="International and domestic flight tickets, visa assistance, hotels worldwide, transfers and sightseeing, booked by our travel consultant." crumbs={crumbs} schema={schema}>
   <PageHero label="Beyond Umrah" title='Travel services, <span class="accent">one consultant</span>' lead="Umrah is our main work, but not our only work. We book trips of every kind for families and businesses." crumbs={crumbs} />
-  <section class="section">
+  <section class="section" aria-labelledby="ts-title">
     <div class="container">
+      <h2 id="ts-title" class="sr-only">What we book</h2>
       <div class="services">
         {services.map((s) => <div class="service"><Icon name={s.icon} /><div><h3>{s.title}</h3><p>{s.text}</p></div></div>)}
       </div>

@@ -32,7 +32,7 @@ const strip = [
     </div>
   </div>
   <div class="hero-route">
-    <div class="container route" aria-label="Our services">
+    <div class="container route" role="region" aria-label="Our services" tabindex="0">
       {strip.map(([t, d], i) => <>{i > 0 && <span class="dot"></span>}<span class="stop">{t}<small>{d}</small></span></>)}
     </div>
   </div>
