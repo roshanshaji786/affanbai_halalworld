@@ -9,7 +9,10 @@ const past = day.getTime() + 864e5 < Date.now();
 const icon: Record<string, string> = { Visa: 'visa', Flights: 'flights', Hotels: 'hotels', Meals: 'meals', Transfers: 'transfers', Sightseeing: 'ziyarat', 'Travel bags': 'bag' };
 ---
 {!past && (
-  <article class="journey reveal" data-journey={j.date}>
+  <article class="journey journey--poster reveal" data-journey={j.date}>
+    <a class="journey-poster" href={u('/images/next-journey-900.webp')} target="_blank" rel="noopener" aria-label={`Open the ${j.title} poster`}>
+      <img src={u('/images/next-journey-560.webp')} srcset={`${u('/images/next-journey-560.webp')} 560w, ${u('/images/next-journey-900.webp')} 900w`} sizes="(min-width: 1020px) 340px, (min-width: 700px) 300px, 92vw" width="560" height="789" loading="lazy" decoding="async" alt={`${j.title} poster: departs ${j.date}, ${j.nights} nights, from ${inr(j.price)}`} />
+    </a>
     <div class="journey-body">
       <div class="journey-col">
       <span class="departure-tag">Our next journey</span>

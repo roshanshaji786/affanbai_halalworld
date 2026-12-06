@@ -20,7 +20,7 @@ const schema = [{
 const others = guides.filter((o) => o.slug !== g.slug);
 ---
 <Base title={g.title} description={g.description} crumbs={crumbs} schema={schema} ogType="article">
-  <PageHero title={g.title} lead={g.description} crumbs={crumbs} />
+  <PageHero image="madinah" title={g.title} lead={g.description} crumbs={crumbs} />
   <section class="section">
     <div class="container"><article class="prose">
       {g.sections.map((s) => <>

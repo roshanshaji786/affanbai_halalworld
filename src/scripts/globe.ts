@@ -41,7 +41,7 @@ const DESTS: (City & { from: number; h?: number })[] = [
 ];
 
 const GOLD = new Color('#ffffff');
-const GOLD_DEEP = new Color('#9fa2a8');
+const GOLD_DEEP = new Color('#bfe3d3');
 const IVORY = new Color('#c9cbd0');
 
 export function vec(lat: number, lon: number, r = 1) {
@@ -85,7 +85,7 @@ export function mount(host: HTMLElement) {
     new ShaderMaterial({
       uniforms: { uRim: { value: GOLD_DEEP } },
       vertexShader: `varying vec3 vN; varying vec3 vV; void main(){ vec4 mv = modelViewMatrix*vec4(position,1.); vN = normalize(normalMatrix*normal); vV = normalize(-mv.xyz); gl_Position = projectionMatrix*mv; }`,
-      fragmentShader: `uniform vec3 uRim; varying vec3 vN; varying vec3 vV; void main(){ float f = pow(1. - max(dot(vN, vV), 0.), 2.6); vec3 base = mix(vec3(0.06,0.06,0.065), vec3(0.15,0.15,0.16), vN.y*.5+.5); gl_FragColor = vec4(base + uRim*f*0.55, 1.); }`,
+      fragmentShader: `uniform vec3 uRim; varying vec3 vN; varying vec3 vV; void main(){ float f = pow(1. - max(dot(vN, vV), 0.), 2.6); vec3 base = mix(vec3(0.06,0.24,0.18), vec3(0.12,0.40,0.31), vN.y*.5+.5); gl_FragColor = vec4(base + uRim*f*0.55, 1.); }`,
     }),
   );
   globe.add(body);

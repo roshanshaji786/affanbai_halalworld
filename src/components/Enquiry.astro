@@ -9,8 +9,9 @@ const months = Array.from({ length: 12 }, (_, i) => {
   const d = new Date(); d.setDate(1); d.setMonth(d.getMonth() + i);
   return d.toLocaleString('en-IN', { month: 'long', year: 'numeric' });
 });
+import { u } from '../lib/url';
 ---
-<section class="section section--dark" id="enquire" aria-labelledby="enq-title">
+<section class="section section--dark has-photo" id="enquire" style={`--bg-sm:url(${u('/images/madinah-umbrellas-800.webp')});--bg-lg:url(${u('/images/madinah-umbrellas-1600.webp')})`} aria-labelledby="enq-title">
   <div class="container enquiry">
     <div>
       <Kicker ar={arabic.contact} text="Enquire" />
