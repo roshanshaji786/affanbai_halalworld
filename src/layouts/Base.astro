@@ -7,6 +7,8 @@ import Footer from '../components/Footer.astro';
 import ActionBar from '../components/ActionBar.astro';
 import { site } from '../data/site';
 import { u } from '../lib/url';
+const sand = import.meta.env.PUBLIC_THEME === 'sand';
+const themeColor = sand ? '#e9e1d1' : '#f6f7f7';
 
 export interface Crumb { name: string; href: string }
 interface Props {
@@ -70,7 +72,7 @@ if (crumbs.length) {
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     {(noindex || preview) && <meta name="robots" content="noindex" />}
-    <meta name="theme-color" content="#f6f7f7" />
+    <meta name="theme-color" content={themeColor} />
     <meta name="geo.region" content="IN-KL" />
     <meta name="geo.placename" content={site.address.locality} />
     <meta name="geo.position" content={`${site.geo.lat};${site.geo.lng}`} />
@@ -104,5 +106,6 @@ if (crumbs.length) {
     <script>
       import '../scripts/ui';
     </script>
+  {sand && <link rel="stylesheet" href={u('/theme-sand.css')} />}
   </body>
 </html>
