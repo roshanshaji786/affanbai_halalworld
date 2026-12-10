@@ -1,0 +1,116 @@
+/* Alternate theme: Sand, Deep Olive & Warm Charcoal (desert and pilgrimage inspired). Loaded only when PUBLIC_THEME=sand. */
+:root {
+  --maroon-950: #e9e1d1;
+  --maroon-900: #f4efe5;
+  --maroon-850: #e2d8c4;
+  --maroon-800: #ffffff;
+  --maroon-700: #3b4d3b;
+  --maroon-600: #4d634d;
+  --gold-300: #8f5f33;
+  --gold-400: #9a6636;
+  --gold-500: #7a4f28;
+  --gold-600: #a8723f;
+  --ivory-50: #ffffff;
+  --ivory-100: #f4efe5;
+  --ink: #2e2c28;
+  --ink-soft: #4f4b44;
+  --line: rgba(59, 77, 59, 0.16);
+  --pattern-gold: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23b87d4b' stroke-opacity='.09' stroke-width='1'%3E%3Cpath d='M40 6l9.9 24.1L74 40l-24.1 9.9L40 74l-9.9-24.1L6 40l24.1-9.9z'/%3E%3Cpath d='M16 16h48v48H16z' transform='rotate(45 40 40)'/%3E%3Cpath d='M16 16h48v48H16z'/%3E%3C/g%3E%3C/svg%3E");
+}
+body { background: #ffffff; }
+.btn { --bg: #3b4d3b; }
+.btn--gold { --bg: linear-gradient(135deg, #4d634d, #3b4d3b); --fg: #ffffff; }
+.accent, .section--dark .accent, .hero .accent, .page-hero .accent, .cta-band .accent { color: #b87d4b; }
+.hero { background: radial-gradient(80% 60% at 75% 35%, #f3e6d3 0%, #f4efe5 55%, #e9e1d1 100%); }
+.section--tint { background: #f4efe5; }
+.section--dark { background: linear-gradient(180deg, #f4efe5, #e9e1d1); }
+.journey, .departure, .cta-band, .aside-card, .pkg--featured, .way--primary { background: linear-gradient(150deg, #ffffff 0%, #f7f2e9 60%, #efe5d3 100%); border: 1px solid rgba(184, 125, 75, 0.22); box-shadow: 0 24px 60px -30px rgba(59, 77, 59, 0.38); }
+.site-footer { background: #e9e1d1; }
+.mobile-menu, .menu-open .site-header { background: #f4efe5; }
+.action-bar { box-shadow: 0 16px 40px -12px rgba(59, 77, 59, 0.4); }
+.way--primary .way-kicker, .hero-eyebrow b { background: #3b4d3b; color: #fff; }
+.photo, .holy figure { box-shadow: 0 24px 60px -30px rgba(59, 77, 59, 0.5); }
+.photo-band { background-color: #f4efe5; background-image: linear-gradient(rgba(244, 239, 229, 0.93), rgba(244, 239, 229, 0.8) 45%, rgba(244, 239, 229, 0.74)), var(--bg-sm); }
+@media (min-width: 900px) { .photo-band { background-image: linear-gradient(rgba(244, 239, 229, 0.93), rgba(244, 239, 229, 0.8) 45%, rgba(244, 239, 229, 0.7)), var(--bg-lg); } }
+.has-photo { background-image: linear-gradient(rgba(244, 239, 229, 0.93), rgba(244, 239, 229, 0.93)), var(--bg-sm); }
+@media (min-width: 900px) {
+  .page-hero.has-photo { background-image: linear-gradient(90deg, rgba(244, 239, 229, 0.98) 0%, rgba(244, 239, 229, 0.93) 45%, rgba(244, 239, 229, 0.35) 100%), var(--bg-lg); }
+  .section--dark.has-photo { background-image: linear-gradient(rgba(244, 239, 229, 0.9), rgba(233, 225, 209, 0.94)), var(--bg-lg); }
+}
+.photo-band .head .lead, .has-photo .lead { color: #3a3732; }
+.photo-band .head::before { background: radial-gradient(closest-side, rgba(250, 246, 239, 0.8), rgba(250, 246, 239, 0)); }
+
+/* ===== Bold full-site pass (10 Dec): olive header, hero, dark sections and footer; terracotta accents ===== */
+:root { --olive: #3b4d3b; --olive-d: #2c3a2c; --terra: #b87d4b; --sand: #e9e1d1; }
+h2, h3 { color: var(--olive); }
+.kicker { color: var(--terra); }
+.kicker .ar { color: var(--olive); }
+
+/* Header: solid olive everywhere, logo in sand tones */
+.site-header, .site-header.is-solid, .site-header.solid, .site-header--light, .menu-open .site-header { background: var(--olive); color: #fff; box-shadow: 0 1px 0 rgba(0,0,0,.15); -webkit-backdrop-filter: none; backdrop-filter: none; --logo-a: #f4efe5; --logo-b: #d9b48f; }
+:root { --logo-a: #f4efe5; --logo-b: #d9b48f; }
+.nav a { color: #fff; opacity: .9; }
+.nav a[aria-current='page']::after { background: var(--terra); height: 2px; }
+.site-header .btn, .header-cta { --bg: var(--terra); }
+.mobile-menu { background: var(--olive); color: #fff; }
+.mobile-menu h2, .mobile-menu h3 { color: #fff; }
+
+/* Home hero and page heroes: deep olive with white type */
+.hero, .page-hero { background: radial-gradient(80% 70% at 75% 35%, #4d634d 0%, #3b4d3b 55%, #2c3a2c 100%); color: #fff; }
+.hero::before, .page-hero::before { --pattern-gold: none; opacity: .35; filter: brightness(2.4); }
+.hero h1, .page-hero h1, .hero h2, .page-hero h2 { color: #fff; }
+.hero .lead, .page-hero .lead, .hero-trust, .crumbs, .page-hero .ar-bg { color: rgba(255,255,255,.86); }
+.page-hero .ar-bg { color: rgba(255,255,255,.06); }
+.crumbs a:hover { color: #e6b98f; }
+.hero .accent, .page-hero .accent { color: #e2a874; }
+.page-hero .kicker { color: #e2a874; }
+.hero-eyebrow { background: rgba(255,255,255,.1); border-color: rgba(255,255,255,.3); color: #fff; }
+.hero-eyebrow b { background: var(--terra); color: #fff; }
+.hero-trust li::before { background: var(--terra); }
+.hero .btn--gold, .page-hero .btn--gold { --bg: var(--terra); --fg: #fff; }
+.hero .btn--ghost, .page-hero .btn--ghost, .page-hero.has-photo .btn--ghost { color: #fff; border-color: rgba(255,255,255,.55); background: transparent; }
+.hero-route { background: var(--sand); border-top: 0; }
+.route { color: var(--olive); }
+.route .dot { background: linear-gradient(90deg, rgba(184,125,75,.2), var(--terra)); }
+.page-hero.has-photo { background-image: linear-gradient(rgba(44,58,44,.9), rgba(44,58,44,.9)), var(--bg-sm); }
+@media (min-width: 900px) { .page-hero.has-photo { background-image: linear-gradient(90deg, rgba(44,58,44,.97) 0%, rgba(59,77,59,.9) 45%, rgba(59,77,59,.45) 100%), var(--bg-lg); } }
+
+/* Dark sections (next journey, enquiry): olive with photo; cards stay light */
+.section--dark, .section--dark.has-photo { background: radial-gradient(120% 80% at 50% 0%, #4d634d, #2c3a2c 75%); color: #fff; }
+.section--dark.has-photo { background-image: linear-gradient(rgba(44,58,44,.9), rgba(44,58,44,.93)), var(--bg-sm); background-size: cover; background-position: center; }
+@media (min-width: 900px) { .section--dark.has-photo { background-image: linear-gradient(rgba(44,58,44,.88), rgba(44,58,44,.92)), var(--bg-lg); } }
+.section--dark > .container > :not(.journey):not(.departure):not(.form) h2, .section--dark .head h2, .section--dark .enquiry > div:first-child h2 { color: #fff; }
+.section--dark .lead, .section--dark .has-photo .lead, .section--dark.has-photo .lead { color: rgba(255,255,255,.85); }
+.section--dark .kicker { color: #e2a874; }
+.section--dark .kicker .ar { color: #f4efe5; }
+.section--dark .accent { color: #e2a874; }
+.section--dark .contact-list, .section--dark .contact-list a { color: #fff; }
+.section--dark .journey, .section--dark .departure, .section--dark .form { color: var(--ink); }
+.section--dark .journey h2, .section--dark .journey h3, .section--dark .departure h2 { color: var(--olive); }
+.section--dark .journey .accent { color: var(--terra); }
+.section--dark .form { background: #fff; border: 1px solid rgba(184,125,75,.3); box-shadow: 0 30px 70px -30px rgba(0,0,0,.5); }
+
+/* Sand sections and cards */
+.section--tint { background: var(--sand); }
+.service, .card, .step, .faq details { background: #fff; border-color: rgba(184,125,75,.25); }
+.service { border-top: 3px solid var(--terra); }
+.service svg { background: var(--olive); color: #f4efe5; }
+.card .more { color: var(--terra); }
+.photo-band { background-image: linear-gradient(rgba(233,225,209,.94), rgba(233,225,209,.84) 45%, rgba(233,225,209,.78)), var(--bg-sm); }
+@media (min-width: 900px) { .photo-band { background-image: linear-gradient(rgba(233,225,209,.94), rgba(233,225,209,.84) 45%, rgba(233,225,209,.74)), var(--bg-lg); } }
+.photo-band .head::before { background: radial-gradient(closest-side, rgba(244,239,229,.85), rgba(244,239,229,0)); }
+
+/* Footer: deep olive */
+.site-footer { background: var(--olive-d); color: rgba(255,255,255,.78); --logo-a: #f4efe5; --logo-b: #d9b48f; }
+.site-footer::before { opacity: .25; }
+.site-footer h2 { color: #e2a874; }
+.footer-brand, .site-footer a { color: #fff; }
+.footer-brand p { color: rgba(255,255,255,.7); }
+.site-footer a:hover { color: #e2a874; }
+.footer-bottom, .credits { color: rgba(255,255,255,.6); border-top-color: rgba(255,255,255,.15); }
+.credits a { color: rgba(255,255,255,.8); }
+
+/* Floating WhatsApp bar */
+.action-bar .btn, .action-bar a { --bg: var(--terra); }
+.section--dark .contact-list svg { background: var(--terra); color: #fff; }
+.section--dark .contact-list small { color: rgba(255,255,255,.65); }
