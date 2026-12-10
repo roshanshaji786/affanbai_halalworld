@@ -1,0 +1,41 @@
+/* Alternate theme: Sand, Deep Olive & Warm Charcoal (desert and pilgrimage inspired). Loaded only when PUBLIC_THEME=sand. */
+:root {
+  --maroon-950: #e9e1d1;
+  --maroon-900: #f4efe5;
+  --maroon-850: #e2d8c4;
+  --maroon-800: #ffffff;
+  --maroon-700: #3b4d3b;
+  --maroon-600: #4d634d;
+  --gold-300: #8f5f33;
+  --gold-400: #9a6636;
+  --gold-500: #7a4f28;
+  --gold-600: #a8723f;
+  --ivory-50: #ffffff;
+  --ivory-100: #f4efe5;
+  --ink: #2e2c28;
+  --ink-soft: #4f4b44;
+  --line: rgba(59, 77, 59, 0.16);
+  --pattern-gold: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23b87d4b' stroke-opacity='.09' stroke-width='1'%3E%3Cpath d='M40 6l9.9 24.1L74 40l-24.1 9.9L40 74l-9.9-24.1L6 40l24.1-9.9z'/%3E%3Cpath d='M16 16h48v48H16z' transform='rotate(45 40 40)'/%3E%3Cpath d='M16 16h48v48H16z'/%3E%3C/g%3E%3C/svg%3E");
+}
+body { background: #ffffff; }
+.btn { --bg: #3b4d3b; }
+.btn--gold { --bg: linear-gradient(135deg, #4d634d, #3b4d3b); --fg: #ffffff; }
+.accent, .section--dark .accent, .hero .accent, .page-hero .accent, .cta-band .accent { color: #b87d4b; }
+.hero { background: radial-gradient(80% 60% at 75% 35%, #f3e6d3 0%, #f4efe5 55%, #e9e1d1 100%); }
+.section--tint { background: #f4efe5; }
+.section--dark { background: linear-gradient(180deg, #f4efe5, #e9e1d1); }
+.journey, .departure, .cta-band, .aside-card, .pkg--featured, .way--primary { background: linear-gradient(150deg, #ffffff 0%, #f7f2e9 60%, #efe5d3 100%); border: 1px solid rgba(184, 125, 75, 0.22); box-shadow: 0 24px 60px -30px rgba(59, 77, 59, 0.38); }
+.site-footer { background: #e9e1d1; }
+.mobile-menu, .menu-open .site-header { background: #f4efe5; }
+.action-bar { box-shadow: 0 16px 40px -12px rgba(59, 77, 59, 0.4); }
+.way--primary .way-kicker, .hero-eyebrow b { background: #3b4d3b; color: #fff; }
+.photo, .holy figure { box-shadow: 0 24px 60px -30px rgba(59, 77, 59, 0.5); }
+.photo-band { background-color: #f4efe5; background-image: linear-gradient(rgba(244, 239, 229, 0.93), rgba(244, 239, 229, 0.8) 45%, rgba(244, 239, 229, 0.74)), var(--bg-sm); }
+@media (min-width: 900px) { .photo-band { background-image: linear-gradient(rgba(244, 239, 229, 0.93), rgba(244, 239, 229, 0.8) 45%, rgba(244, 239, 229, 0.7)), var(--bg-lg); } }
+.has-photo { background-image: linear-gradient(rgba(244, 239, 229, 0.93), rgba(244, 239, 229, 0.93)), var(--bg-sm); }
+@media (min-width: 900px) {
+  .page-hero.has-photo { background-image: linear-gradient(90deg, rgba(244, 239, 229, 0.98) 0%, rgba(244, 239, 229, 0.93) 45%, rgba(244, 239, 229, 0.35) 100%), var(--bg-lg); }
+  .section--dark.has-photo { background-image: linear-gradient(rgba(244, 239, 229, 0.9), rgba(233, 225, 209, 0.94)), var(--bg-lg); }
+}
+.photo-band .head .lead, .has-photo .lead { color: #3a3732; }
+.photo-band .head::before { background: radial-gradient(closest-side, rgba(250, 246, 239, 0.8), rgba(250, 246, 239, 0)); }
