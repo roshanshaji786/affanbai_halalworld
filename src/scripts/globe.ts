@@ -40,11 +40,15 @@ const DESTS: (City & { from: number; h?: number })[] = [
   { name: 'Baku', lat: 40.41, lon: 49.87, from: 0 },
 ];
 
-const TEAL = import.meta.env.PUBLIC_THEME === 'teal';
-const GOLD = new Color(TEAL ? '#f0dcab' : '#ffffff');
-const GOLD_DEEP = new Color(TEAL ? '#d4b475' : '#9fa2a8');
-const IVORY = new Color(TEAL ? '#8fb3b6' : '#c9cbd0');
-const BODY = TEAL ? 'vec3(0.025,0.11,0.12), vec3(0.08,0.24,0.26)' : 'vec3(0.06,0.06,0.065), vec3(0.15,0.15,0.16)';
+const PAL: Record<string, [string, string, string, string]> = {
+  teal: ['#f0dcab', '#d4b475', '#8fb3b6', 'vec3(0.025,0.11,0.12), vec3(0.08,0.24,0.26)'],
+  emerald: ['#ecd49a', '#c8a24a', '#8fbfa9', 'vec3(0.02,0.11,0.08), vec3(0.06,0.25,0.19)'],
+};
+const P = PAL[import.meta.env.PUBLIC_THEME ?? ''] ?? ['#ffffff', '#9fa2a8', '#c9cbd0', 'vec3(0.06,0.06,0.065), vec3(0.15,0.15,0.16)'];
+const GOLD = new Color(P[0]);
+const GOLD_DEEP = new Color(P[1]);
+const IVORY = new Color(P[2]);
+const BODY = P[3];
 
 export function vec(lat: number, lon: number, r = 1) {
   const phi = ((90 - lat) * Math.PI) / 180;
