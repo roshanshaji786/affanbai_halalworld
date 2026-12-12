@@ -2,6 +2,7 @@
  * Hero globe: dotted earth, gold flight arcs from Kerala to the holy cities and beyond.
  * Loaded lazily (after first paint) and only on capable devices. Tree-shaken three.js imports keep it small.
  */
+import { mapColour } from './map-colours';
 import {
   AdditiveBlending,
   BackSide,
@@ -111,7 +112,7 @@ export function mount(host: HTMLElement) {
   );
   world.add(halo);
 
-  // Land dots. Dots near the routes glow gold; the rest are soft ivory.
+  // Land dots in map colours (like the Halal World world map); dots near the routes glow a little brighter.
   const n = LAND.length / 2;
   const pos = new Float32Array(n * 3);
   const col = new Float32Array(n * 3);
@@ -123,7 +124,7 @@ export function mount(host: HTMLElement) {
     pos.set([v.x, v.y, v.z], i * 3);
     let near = 0;
     for (const h of hot) near = Math.max(near, 1 - Math.min(v.distanceTo(h) / 0.35, 1));
-    tmp.copy(IVORY).lerp(GOLD, Math.min(1, near * 1.4));
+    tmp.set(mapColour(LAND[i * 2] / 10, LAND[i * 2 + 1] / 10)).lerp(GOLD, Math.min(0.55, near * 0.9));
     col.set([tmp.r, tmp.g, tmp.b], i * 3);
     rnd[i] = Math.random();
   }
@@ -137,8 +138,8 @@ export function mount(host: HTMLElement) {
       uniforms,
       vertexShader: `uniform float uTime; uniform float uPixelRatio; attribute vec3 color; attribute float aRnd; varying vec3 vC; varying float vA;
         void main(){ vec4 mv = modelViewMatrix*vec4(position,1.); vec3 n = normalize((modelViewMatrix*vec4(position,0.)).xyz);
-          float facing = smoothstep(-0.05, 0.45, n.z); vC = color; vA = facing*(0.55 + 0.45*sin(uTime*1.3 + aRnd*40.));
-          gl_PointSize = (2.6 + aRnd*1.4) * uPixelRatio * (4.4 / -mv.z); gl_Position = projectionMatrix*mv; }`,
+          float facing = smoothstep(-0.05, 0.45, n.z); vC = color; vA = facing*(0.85 + 0.15*sin(uTime*1.3 + aRnd*40.));
+          gl_PointSize = (3.0 + aRnd*1.2) * uPixelRatio * (4.4 / -mv.z); gl_Position = projectionMatrix*mv; }`,
       fragmentShader: `varying vec3 vC; varying float vA; void main(){ float d = length(gl_PointCoord-.5); if(d>.5) discard; gl_FragColor = vec4(vC, vA*smoothstep(.5,.1,d)); }`,
       transparent: true,
       depthWrite: false,
