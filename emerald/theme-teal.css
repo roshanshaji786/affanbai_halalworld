@@ -122,3 +122,42 @@ h2, h3 { color: var(--teal); }
 .section--dark .contact-list svg { background: #d4b475; color: #123c42; }
 .service { border-top-color: #d4b475; }
 body { background: #f7f5f0; color: #2b3336; }
+
+/* ===== 60-30-10 pass (10 Dec): cream 60%, midnight teal 30%, champagne gold 10% (buttons, badges, small highlights only) ===== */
+:root { --ink: #1e2421; --ink-soft: #3d4744; --line: rgba(18, 60, 66, 0.14); }
+body { background: #f7f5f0; color: #1e2421; }
+p, li, .lead { color: inherit; }
+.section .lead, .head .lead { color: #3d4744; }
+h1, h2, h3, h4 { color: #123c42; }
+.hero h1, .page-hero h1, .section--dark .head h2, .section--dark .enquiry > div:first-child h2 { color: #fff; }
+
+/* Gold limited to CTAs and badges; accents on light backgrounds turn teal */
+.accent, .section .accent { color: #1d525a; }
+.hero .accent, .page-hero .accent, .section--dark .accent { color: #d4b475; }
+.section--dark .journey .accent { color: #1d525a; }
+.kicker { color: #1d525a; }
+.kicker .ar { color: #123c42; }
+.section--dark .kicker, .page-hero .kicker { color: #d4b475; }
+.card .more, .link { color: #123c42; }
+
+/* Cards: white on cream, teal hairline, no gold stripe */
+.service, .card, .step, .faq details, .way { background: #fff; border: 1px solid rgba(18, 60, 66, 0.14); }
+.service { border-top: 1px solid rgba(18, 60, 66, 0.14); }
+.service svg { background: rgba(18, 60, 66, 0.08); color: #123c42; }
+.journey, .departure, .cta-band, .aside-card, .pkg--featured, .way--primary { background: #fff; border: 1px solid rgba(18, 60, 66, 0.16); box-shadow: 0 24px 60px -34px rgba(18, 60, 66, 0.45); }
+
+/* Itinerary details, dates and prices: dark teal, bold, easy to scan */
+.journey-when span { background: #f7f5f0; border-color: rgba(18, 60, 66, 0.18); color: #3d4744; }
+.journey-when b, .price strong, .aside-card .price strong { color: #123c42; }
+.journey-route { color: #123c42; }
+.price small, .aside-card .price small { color: #3d4744; }
+.chips li { background: #f7f5f0; border-color: rgba(18, 60, 66, 0.16); color: #1e2421; }
+.route { color: #123c42; }
+.route .stop small { color: #3d4744; }
+.route .dot { background: linear-gradient(90deg, rgba(18, 60, 66, 0.15), rgba(18, 60, 66, 0.55)); }
+.hero-route { background: #efebe2; }
+.photo-band { background-image: linear-gradient(rgba(247, 245, 240, 0.95), rgba(247, 245, 240, 0.86) 45%, rgba(247, 245, 240, 0.8)), var(--bg-sm); }
+@media (min-width: 900px) { .photo-band { background-image: linear-gradient(rgba(247, 245, 240, 0.95), rgba(247, 245, 240, 0.86) 45%, rgba(247, 245, 240, 0.78)), var(--bg-lg); } }
+.section--tint { background: #efebe2; }
+.hero-trust li::before { background: #d4b475; }
+.footer-bottom a, .credits a { color: rgba(255, 255, 255, 0.85); }

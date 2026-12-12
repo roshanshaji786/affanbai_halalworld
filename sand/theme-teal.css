@@ -1,0 +1,163 @@
+/* Alternate theme: Midnight Teal, Soft Cream & Champagne. Loaded only when PUBLIC_THEME=teal. Generated from theme-sand.css. */
+:root {
+  --maroon-950: #efebe2;
+  --maroon-900: #f7f5f0;
+  --maroon-850: #e6e0d3;
+  --maroon-800: #ffffff;
+  --maroon-700: #123c42;
+  --maroon-600: #1d525a;
+  --gold-300: #7d6128;
+  --gold-400: #8a6c2e;
+  --gold-500: #6e5523;
+  --gold-600: #9a7b36;
+  --ivory-50: #ffffff;
+  --ivory-100: #f7f5f0;
+  --ink: #2b3336;
+  --ink-soft: #4a5457;
+  --line: rgba(18, 60, 66, 0.16);
+  --pattern-gold: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23d4b475' stroke-opacity='.09' stroke-width='1'%3E%3Cpath d='M40 6l9.9 24.1L74 40l-24.1 9.9L40 74l-9.9-24.1L6 40l24.1-9.9z'/%3E%3Cpath d='M16 16h48v48H16z' transform='rotate(45 40 40)'/%3E%3Cpath d='M16 16h48v48H16z'/%3E%3C/g%3E%3C/svg%3E");
+}
+body { background: #ffffff; }
+.btn { --bg: #123c42; }
+.btn--gold { --bg: linear-gradient(135deg, #1d525a, #123c42); --fg: #ffffff; }
+.accent, .section--dark .accent, .hero .accent, .page-hero .accent, .cta-band .accent { color: #9a7b36; }
+.hero { background: radial-gradient(80% 60% at 75% 35%, #eef0ea 0%, #f7f5f0 55%, #efebe2 100%); }
+.section--tint { background: #f7f5f0; }
+.section--dark { background: linear-gradient(180deg, #f7f5f0, #efebe2); }
+.journey, .departure, .cta-band, .aside-card, .pkg--featured, .way--primary { background: linear-gradient(150deg, #ffffff 0%, #f9f8f4 60%, #ece6d8 100%); border: 1px solid rgba(212, 180, 117, 0.22); box-shadow: 0 24px 60px -30px rgba(18, 60, 66, 0.38); }
+.site-footer { background: #efebe2; }
+.mobile-menu, .menu-open .site-header { background: #f7f5f0; }
+.action-bar { box-shadow: 0 16px 40px -12px rgba(18, 60, 66, 0.4); }
+.way--primary .way-kicker, .hero-eyebrow b { background: #123c42; color: #fff; }
+.photo, .holy figure { box-shadow: 0 24px 60px -30px rgba(18, 60, 66, 0.5); }
+.photo-band { background-color: #f7f5f0; background-image: linear-gradient(rgba(247, 245, 240, 0.93), rgba(247, 245, 240, 0.8) 45%, rgba(247, 245, 240, 0.74)), var(--bg-sm); }
+@media (min-width: 900px) { .photo-band { background-image: linear-gradient(rgba(247, 245, 240, 0.93), rgba(247, 245, 240, 0.8) 45%, rgba(247, 245, 240, 0.7)), var(--bg-lg); } }
+.has-photo { background-image: linear-gradient(rgba(247, 245, 240, 0.93), rgba(247, 245, 240, 0.93)), var(--bg-sm); }
+@media (min-width: 900px) {
+  .page-hero.has-photo { background-image: linear-gradient(90deg, rgba(247, 245, 240, 0.98) 0%, rgba(247, 245, 240, 0.93) 45%, rgba(247, 245, 240, 0.35) 100%), var(--bg-lg); }
+  .section--dark.has-photo { background-image: linear-gradient(rgba(247, 245, 240, 0.9), rgba(239, 235, 226, 0.94)), var(--bg-lg); }
+}
+.photo-band .head .lead, .has-photo .lead { color: #2f383b; }
+.photo-band .head::before { background: radial-gradient(closest-side, rgba(250, 249, 246, 0.8), rgba(250, 249, 246, 0)); }
+
+/* ===== Bold full-site pass (10 Dec): olive header, hero, dark sections and footer; terracotta accents ===== */
+:root { --teal: #123c42; --teal-d: #0c2a2f; --champ: #9a7b36; --cream: #efebe2; }
+h2, h3 { color: var(--teal); }
+.kicker { color: var(--champ); }
+.kicker .ar { color: var(--teal); }
+
+/* Header: solid olive everywhere, logo in sand tones */
+.site-header, .site-header.is-solid, .site-header.solid, .site-header--light, .menu-open .site-header { background: var(--teal); color: #fff; box-shadow: 0 1px 0 rgba(0,0,0,.15); -webkit-backdrop-filter: none; backdrop-filter: none; --logo-a: #f7f5f0; --logo-b: #d4b475; }
+:root { --logo-a: #f7f5f0; --logo-b: #d4b475; }
+.nav a { color: #fff; opacity: .9; }
+.nav a[aria-current='page']::after { background: var(--champ); height: 2px; }
+.site-header .btn, .header-cta { --bg: var(--champ); }
+.mobile-menu { background: var(--teal); color: #fff; }
+.mobile-menu h2, .mobile-menu h3 { color: #fff; }
+
+/* Home hero and page heroes: deep olive with white type */
+.hero, .page-hero { background: radial-gradient(80% 70% at 75% 35%, #1d525a 0%, #123c42 55%, #0c2a2f 100%); color: #fff; }
+.hero::before, .page-hero::before { --pattern-gold: none; opacity: .35; filter: brightness(2.4); }
+.hero h1, .page-hero h1, .hero h2, .page-hero h2 { color: #fff; }
+.hero .lead, .page-hero .lead, .hero-trust, .crumbs, .page-hero .ar-bg { color: rgba(255,255,255,.86); }
+.page-hero .ar-bg { color: rgba(255,255,255,.06); }
+.crumbs a:hover { color: #e3c98c; }
+.hero .accent, .page-hero .accent { color: #d4b475; }
+.page-hero .kicker { color: #d4b475; }
+.hero-eyebrow { background: rgba(255,255,255,.1); border-color: rgba(255,255,255,.3); color: #fff; }
+.hero-eyebrow b { background: var(--champ); color: #fff; }
+.hero-trust li::before { background: var(--champ); }
+.hero .btn--gold, .page-hero .btn--gold { --bg: var(--champ); --fg: #fff; }
+.hero .btn--ghost, .page-hero .btn--ghost, .page-hero.has-photo .btn--ghost { color: #fff; border-color: rgba(255,255,255,.55); background: transparent; }
+.hero-route { background: var(--cream); border-top: 0; }
+.route { color: var(--teal); }
+.route .dot { background: linear-gradient(90deg, rgba(212,180,117,.2), var(--champ)); }
+.page-hero.has-photo { background-image: linear-gradient(rgba(12,42,47,.9), rgba(12,42,47,.9)), var(--bg-sm); }
+@media (min-width: 900px) { .page-hero.has-photo { background-image: linear-gradient(90deg, rgba(12,42,47,.97) 0%, rgba(18,60,66,.9) 45%, rgba(18,60,66,.45) 100%), var(--bg-lg); } }
+
+/* Dark sections (next journey, enquiry): olive with photo; cards stay light */
+.section--dark, .section--dark.has-photo { background: radial-gradient(120% 80% at 50% 0%, #1d525a, #0c2a2f 75%); color: #fff; }
+.section--dark.has-photo { background-image: linear-gradient(rgba(12,42,47,.9), rgba(12,42,47,.93)), var(--bg-sm); background-size: cover; background-position: center; }
+@media (min-width: 900px) { .section--dark.has-photo { background-image: linear-gradient(rgba(12,42,47,.88), rgba(12,42,47,.92)), var(--bg-lg); } }
+.section--dark > .container > :not(.journey):not(.departure):not(.form) h2, .section--dark .head h2, .section--dark .enquiry > div:first-child h2 { color: #fff; }
+.section--dark .lead, .section--dark .has-photo .lead, .section--dark.has-photo .lead { color: rgba(255,255,255,.85); }
+.section--dark .kicker { color: #d4b475; }
+.section--dark .kicker .ar { color: #f7f5f0; }
+.section--dark .accent { color: #d4b475; }
+.section--dark .contact-list, .section--dark .contact-list a { color: #fff; }
+.section--dark .journey, .section--dark .departure, .section--dark .form { color: var(--ink); }
+.section--dark .journey h2, .section--dark .journey h3, .section--dark .departure h2 { color: var(--teal); }
+.section--dark .journey .accent { color: var(--champ); }
+.section--dark .form { background: #fff; border: 1px solid rgba(212,180,117,.3); box-shadow: 0 30px 70px -30px rgba(0,0,0,.5); }
+
+/* Sand sections and cards */
+.section--tint { background: var(--cream); }
+.service, .card, .step, .faq details { background: #fff; border-color: rgba(212,180,117,.25); }
+.service { border-top: 3px solid var(--champ); }
+.service svg { background: var(--teal); color: #f7f5f0; }
+.card .more { color: var(--champ); }
+.photo-band { background-image: linear-gradient(rgba(239,235,226,.94), rgba(239,235,226,.84) 45%, rgba(239,235,226,.78)), var(--bg-sm); }
+@media (min-width: 900px) { .photo-band { background-image: linear-gradient(rgba(239,235,226,.94), rgba(239,235,226,.84) 45%, rgba(239,235,226,.74)), var(--bg-lg); } }
+.photo-band .head::before { background: radial-gradient(closest-side, rgba(247,245,240,.85), rgba(247,245,240,0)); }
+
+/* Footer: deep olive */
+.site-footer { background: var(--teal-d); color: rgba(255,255,255,.78); --logo-a: #f7f5f0; --logo-b: #d4b475; }
+.site-footer::before { opacity: .25; }
+.site-footer h2 { color: #d4b475; }
+.footer-brand, .site-footer a { color: #fff; }
+.footer-brand p { color: rgba(255,255,255,.7); }
+.site-footer a:hover { color: #d4b475; }
+.footer-bottom, .credits { color: rgba(255,255,255,.6); border-top-color: rgba(255,255,255,.15); }
+.credits a { color: rgba(255,255,255,.8); }
+
+/* Floating WhatsApp bar */
+.action-bar .btn, .action-bar a { --bg: var(--champ); }
+.section--dark .contact-list svg { background: var(--champ); color: #fff; }
+.section--dark .contact-list small { color: rgba(255,255,255,.65); }
+
+/* Champagne buttons and badges with midnight teal text */
+.btn--gold, .hero .btn--gold, .page-hero .btn--gold, .site-header .btn, .header-cta, .action-bar .btn, .action-bar a { --bg: #d4b475; --fg: #123c42; color: #123c42; }
+.hero-eyebrow b, .way--primary .way-kicker { background: #d4b475; color: #123c42; }
+.service svg { background: #123c42; color: #d4b475; }
+.section--dark .contact-list svg { background: #d4b475; color: #123c42; }
+.service { border-top-color: #d4b475; }
+body { background: #f7f5f0; color: #2b3336; }
+
+/* ===== 60-30-10 pass (10 Dec): cream 60%, midnight teal 30%, champagne gold 10% (buttons, badges, small highlights only) ===== */
+:root { --ink: #1e2421; --ink-soft: #3d4744; --line: rgba(18, 60, 66, 0.14); }
+body { background: #f7f5f0; color: #1e2421; }
+p, li, .lead { color: inherit; }
+.section .lead, .head .lead { color: #3d4744; }
+h1, h2, h3, h4 { color: #123c42; }
+.hero h1, .page-hero h1, .section--dark .head h2, .section--dark .enquiry > div:first-child h2 { color: #fff; }
+
+/* Gold limited to CTAs and badges; accents on light backgrounds turn teal */
+.accent, .section .accent { color: #1d525a; }
+.hero .accent, .page-hero .accent, .section--dark .accent { color: #d4b475; }
+.section--dark .journey .accent { color: #1d525a; }
+.kicker { color: #1d525a; }
+.kicker .ar { color: #123c42; }
+.section--dark .kicker, .page-hero .kicker { color: #d4b475; }
+.card .more, .link { color: #123c42; }
+
+/* Cards: white on cream, teal hairline, no gold stripe */
+.service, .card, .step, .faq details, .way { background: #fff; border: 1px solid rgba(18, 60, 66, 0.14); }
+.service { border-top: 1px solid rgba(18, 60, 66, 0.14); }
+.service svg { background: rgba(18, 60, 66, 0.08); color: #123c42; }
+.journey, .departure, .cta-band, .aside-card, .pkg--featured, .way--primary { background: #fff; border: 1px solid rgba(18, 60, 66, 0.16); box-shadow: 0 24px 60px -34px rgba(18, 60, 66, 0.45); }
+
+/* Itinerary details, dates and prices: dark teal, bold, easy to scan */
+.journey-when span { background: #f7f5f0; border-color: rgba(18, 60, 66, 0.18); color: #3d4744; }
+.journey-when b, .price strong, .aside-card .price strong { color: #123c42; }
+.journey-route { color: #123c42; }
+.price small, .aside-card .price small { color: #3d4744; }
+.chips li { background: #f7f5f0; border-color: rgba(18, 60, 66, 0.16); color: #1e2421; }
+.route { color: #123c42; }
+.route .stop small { color: #3d4744; }
+.route .dot { background: linear-gradient(90deg, rgba(18, 60, 66, 0.15), rgba(18, 60, 66, 0.55)); }
+.hero-route { background: #efebe2; }
+.photo-band { background-image: linear-gradient(rgba(247, 245, 240, 0.95), rgba(247, 245, 240, 0.86) 45%, rgba(247, 245, 240, 0.8)), var(--bg-sm); }
+@media (min-width: 900px) { .photo-band { background-image: linear-gradient(rgba(247, 245, 240, 0.95), rgba(247, 245, 240, 0.86) 45%, rgba(247, 245, 240, 0.78)), var(--bg-lg); } }
+.section--tint { background: #efebe2; }
+.hero-trust li::before { background: #d4b475; }
+.footer-bottom a, .credits a { color: rgba(255, 255, 255, 0.85); }
